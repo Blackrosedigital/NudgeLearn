@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://formsubmit.co; form-action 'self' https://formsubmit.co; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Nudge Learn: the AI tutor that nudges, not tells</title>
+<meta name="description" content="An AI tutor for Years 7 to 11 that asks your child to have a go first, then gives hints one step at a time. Maths and English first, with parents kept in the loop.">
+<meta property="og:title" content="Nudge Learn: the AI tutor that nudges, not tells">
+<meta property="og:description" content="Hints, not answers. Exam-board practice, timed mocks and a parent dashboard, for Years 7 to 11.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0E6464">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/styles.css">
+<script src="assets/app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Nudge Learn home">
+      <img src="assets/logo.svg" alt="" width="40" height="40">
+      <span class="wordmark">
+        <b><span>nudge</span> <em>learn</em></b>
+        <svg viewBox="0 0 132 10" aria-hidden="true"><path d="M2 6 C 44 7, 90 7, 124 2" fill="none" stroke="#E8833A" stroke-width="3" stroke-linecap="round"/></svg>
+      </span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#modes">How it works</a>
+      <a href="#map">Nudge Map</a>
+      <a href="#parents">For parents</a>
+      <a href="#pricing">Pricing</a>
+      <a class="btn btn-primary" href="#pilot">Join the free pilot</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top" aria-labelledby="hero-title">
+  <div class="wrap">
+    <div class="hero-copy">
+      <h1 id="hero-title">Stuck? Get a <span class="lift">nudge</span>, not the answer.</h1>
+      <p class="lede">Nudge Learn is an AI tutor for Years 7 to 11. It asks your child to have a go first, then gives hints one step at a time, so the thinking stays theirs and the learning sticks.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#pilot">Join the free pilot</a>
+        <a class="btn btn-ghost" href="#modes">See how it works</a>
+      </div>
+      <p class="hero-note">Maths and English first, matched to the national curriculum and your child's GCSE exam board. Made in the UK by Black Rose Digital.</p>
+    </div>
+
+    <div class="tutor squared" id="demo" aria-labelledby="demo-title">
+      <div class="tutor-bar">
+        <strong id="demo-title">Try it: Year 9 Maths</strong>
+        <span>Solving linear equations</span>
+      </div>
+      <div class="tutor-body" id="demo-log" aria-live="polite">
+        <div class="q-card"><span class="muted small">Solve for x</span><div class="q">2x − 7 = 11</div></div>
+        <div class="bubble tutor-says">Have a go first. Type your answer below, or ask me for a hint.</div>
+      </div>
+      <form class="tutor-input" id="demo-form" novalidate>
+        <label class="visually-hidden" for="demo-answer">Your answer for x</label>
+        <input id="demo-answer" name="answer" inputmode="decimal" autocomplete="off" placeholder="x = ?" maxlength="12">
+        <button class="btn btn-primary" type="submit">Check my answer</button>
+        <button class="btn btn-spark" type="button" id="demo-hint">Give me a hint</button>
+      </form>
+      <p class="tutor-foot">This is a demo with one question. In the real tutor, every answer is checked against reviewed content.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section band-white" id="modes" aria-labelledby="modes-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="modes-title">Four ways to study, one tutor</h2>
+      <p class="lede">Learn something new, practise it, test it under exam conditions, or snap a question you're stuck on. Every mode nudges rather than tells.</p>
+    </div>
+
+    <div class="modes">
+      <div class="mode-tabs" role="tablist" aria-label="Study modes">
+        <button class="mode-tab" role="tab" id="tab-learn" aria-controls="panel-learn" aria-selected="true">Learn<small>A short lesson, then questions</small></button>
+        <button class="mode-tab" role="tab" id="tab-practise" aria-controls="panel-practise" aria-selected="false" tabindex="-1">Practise<small>Questions that adapt to you</small></button>
+        <button class="mode-tab" role="tab" id="tab-exam" aria-controls="panel-exam" aria-selected="false" tabindex="-1">Exam mode<small>Timed mocks for your board</small></button>
+        <button class="mode-tab" role="tab" id="tab-snap" aria-controls="panel-snap" aria-selected="false" tabindex="-1">Snap a question<small>Photo of homework you're stuck on</small></button>
+      </div>
+
+      <div class="mode-panel" role="tabpanel" id="panel-learn" aria-labelledby="tab-learn">
+        <div>
+          <h3>Learn</h3>
+          <p class="muted">A conversation, not a lecture. The tutor explains one idea at a time in plain words, checks it landed with a quick question, and only then moves on.</p>
+          <ul>
+            <li>Lessons follow the unit your school is teaching</li>
+            <li>Key terms to tap and check</li>
+            <li>Ask anything about the topic, by typing or talking</li>
+          </ul>
+        </div>
+        <div class="mode-stage squared">
+          <div class="bubble tutor-says">An equation is like a balance. Whatever you do to one side, you do to the other. If 3x + 5 = 20, what could you do to both sides first?</div>
+          <div class="choice" id="learn-choice">
+            <button type="button" data-right="true">Take away 5 from both sides</button>
+            <button type="button">Divide only the left side by 3</button>
+            <button type="button">Add 5 to the right side</button>
+          </div>
+          <p class="small" id="learn-feedback" aria-live="polite"></p>
+        </div>
+      </div>
+
+      <div class="mode-panel" role="tabpanel" id="panel-practise" aria-labelledby="tab-practise" hidden>
+        <div>
+          <h3>Practise</h3>
+          <p class="muted">Questions get harder when you're flying and ease off when you're stuck. Topics you find tricky come back for review until they stick.</p>
+          <ul>
+            <li>Exam-style questions in your board's style</li>
+            <li>Instant marking that explains how to gain the marks</li>
+            <li>Printable worksheets with a separate answer sheet</li>
+          </ul>
+        </div>
+        <div class="mode-stage squared">
+          <p class="small muted">This week's practice</p>
+          <div class="paper-row"><span>Solving equations</span><b>Secure</b></div>
+          <div class="meter"><i data-w="88"></i></div>
+          <div class="paper-row"><span>Expanding brackets</span><b>Growing</b></div>
+          <div class="meter"><i data-w="54"></i></div>
+          <div class="paper-row"><span>Persuasive openings</span><b>Revisit</b></div>
+          <div class="meter"><i data-w="31"></i></div>
+          <p class="small muted">Sample student</p>
+        </div>
+      </div>
+
+      <div class="mode-panel" role="tabpanel" id="panel-exam" aria-labelledby="tab-exam" hidden>
+        <div>
+          <h3>Exam mode</h3>
+          <p class="muted">Mock papers built for your exam board, sat against the clock. Hints are switched off, just like the real thing, and the paper is marked the moment you finish.</p>
+          <ul>
+            <li>Practice papers for AQA English and Pearson Edexcel Maths first</li>
+            <li>Marked against the mark scheme, with feedback per question</li>
+            <li>A plan for what to revise before the next mock</li>
+          </ul>
+        </div>
+        <div class="mode-stage squared">
+          <p class="small muted">Practice paper: Maths, Foundation</p>
+          <div class="timer" id="exam-timer" role="timer" aria-live="off">01:30:00</div>
+          <div class="hero-actions">
+            <button class="btn btn-primary" type="button" id="exam-start">Start the clock</button>
+            <button class="btn btn-ghost" type="button" id="exam-reset">Reset</button>
+          </div>
+          <p class="small muted">Demo timer only. The real paper opens with it.</p>
+        </div>
+      </div>
+
+      <div class="mode-panel" role="tabpanel" id="panel-snap" aria-labelledby="tab-snap" hidden>
+        <div>
+          <h3>Snap a question</h3>
+          <p class="muted">Stuck on homework? Take a photo. Nudge Learn reads the question and walks your child through it with hints, without handing over the answer to copy.</p>
+          <ul>
+            <li>Works with printed and handwritten questions</li>
+            <li>Starts with "what do you know already?"</li>
+            <li>Parents can see every snapped question</li>
+          </ul>
+        </div>
+        <div class="mode-stage squared">
+          <div class="drop">
+            <label for="snap-file"><b>Choose a photo of a question</b></label>
+            <input type="file" id="snap-file" accept="image/png, image/jpeg, image/webp">
+            <span class="small muted">Demo: your photo stays on your device and is never uploaded.</span>
+          </div>
+          <div id="snap-out" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="map" aria-labelledby="map-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="map-title">The Nudge Map shows the whole journey</h2>
+      <p class="lede">Every unit from Year 7 to Year 11 is a stepping stone. Your child can see what's secure, what's growing and what to revisit next. Tap a stone to look inside.</p>
+    </div>
+    <div class="map-wrap">
+      <div class="map squared">
+        <div class="map-year"><span>Year 7</span><div class="stones" data-year="7"></div></div>
+        <div class="map-year"><span>Year 8</span><div class="stones" data-year="8"></div></div>
+        <div class="map-year"><span>Year 9</span><div class="stones" data-year="9"></div></div>
+        <div class="map-year"><span>Year 10</span><div class="stones" data-year="10"></div></div>
+        <div class="map-year"><span>Year 11</span><div class="stones" data-year="11"></div></div>
+        <div class="map-key">
+          <span><i class="k-secure"></i>Secure</span>
+          <span><i class="k-growing"></i>Growing</span>
+          <span><i class="k-revisit"></i>Revisit</span>
+          <span><i></i>Not started</span>
+        </div>
+      </div>
+      <div class="map-detail" id="map-detail" aria-live="polite">
+        <h3>Maths, Year 9</h3>
+        <p class="muted">Tap any stone on the map to see what the unit covers and what to do next.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section band-ink" id="different" aria-labelledby="diff-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="diff-title">What makes Nudge Learn different</h2>
+    </div>
+    <div class="diff">
+      <div><h3>Hints, not answers</h3><p>It asks for an attempt first and gives up to three hints. It never just hands over a solution to copy.</p></div>
+      <div><h3>Parents in the loop</h3><p>A weekly summary, time limits, quiet hours and every conversation to read, including voice transcripts.</p></div>
+      <div><h3>Languages with speaking practice</h3><p>Spanish, French and Portuguese are coming, with pronunciation feedback so students can practise out loud.</p></div>
+      <div><h3>Practice away from the screen</h3><p>Any unit prints as a worksheet, with a separate answer sheet for a parent to mark.</p></div>
+      <div><h3>Built for children's safety</h3><p>Designed to meet the Department for Education's generative AI product safety standards, with harmful content filtered and safeguarding alerts for parents.</p></div>
+      <div><h3>Your data stays in the UK</h3><p>No adverts, no selling data, and children's work is never used to train AI. Read our <a href="privacy.html">privacy notice</a>.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="parents" aria-labelledby="parents-title">
+  <div class="wrap parents">
+    <div class="section-head">
+      <h2 id="parents-title">You see the progress, they do the thinking</h2>
+      <p class="lede">You create the account and set the rules. Each week you get a plain-English summary of what your child covered and where they need help.</p>
+      <ul class="ticks">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#0E6464"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Weekly summary</b> of topics, time spent, strengths and topics to revisit</span></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#0E6464"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Daily time limits</b> and quiet hours you control</span></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#0E6464"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Every conversation</b> and voice transcript, ready to read</span></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#0E6464"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Safeguarding alerts</b> the moment the tutor spots a worry</span></li>
+      </ul>
+    </div>
+    <div class="report" aria-label="Example weekly summary">
+      <div><h3>This week</h3><p class="small muted">Example summary with sample data</p></div>
+      <div class="report-row"><span>Maths</span><div class="meter"><i data-w="62"></i></div><b>1 h 30</b></div>
+      <div class="report-row"><span>English</span><div class="meter"><i data-w="44"></i></div><b>1 h 10</b></div>
+      <p>Strong on solving equations and persuasive techniques. Worth revisiting: expanding brackets and paragraph openings.</p>
+      <div class="flag"><b>Thinking for themselves:</b> used all three hints on 4 of 18 questions. The tutor is nudging them to try first.</div>
+    </div>
+  </div>
+</section>
+
+<section class="section band-white" id="pricing" aria-labelledby="pricing-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="pricing-title">Simple plans that grow with the subjects</h2>
+      <p class="lede">Start free. Upgrade when the tutor is helping. Cancel any time.</p>
+    </div>
+    <div class="plans">
+      <div class="plan">
+        <h3>Free</h3>
+        <div class="price">£0</div>
+        <ul><li>Unit maps for every year</li><li>Key terms and self-test questions</li><li>Progress tracker</li></ul>
+      </div>
+      <div class="plan is-main">
+        <h3>Core</h3>
+        <div class="price">£0 <small>during the pilot</small></div>
+        <ul><li>Maths and English</li><li>The AI tutor, by text or voice</li><li>Exam mode and instant marking</li><li>Printable worksheets</li><li>Parent dashboard</li></ul>
+      </div>
+      <div class="plan is-soon">
+        <span class="tag">Coming soon</span>
+        <h3>Plus</h3>
+        <ul><li>Everything in Core</li><li>Science and humanities, as they're added</li></ul>
+      </div>
+      <div class="plan is-soon">
+        <span class="tag">Coming soon</span>
+        <h3>Complete</h3>
+        <ul><li>Every subject</li><li>Spanish, French and Portuguese with speaking practice</li><li>A discount for each extra child</li></ul>
+      </div>
+    </div>
+    <div class="pilot-strip">
+      <p><b>Founding families pilot:</b> full access to Core, free, for a small group of families who'll give us honest feedback.</p>
+      <a class="btn btn-spark" href="#pilot">Apply for a place</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="pilot" aria-labelledby="pilot-title">
+  <div class="wrap signup">
+    <div class="section-head">
+      <h2 id="pilot-title">Join the free pilot</h2>
+      <p class="lede">We're looking for families with children in Years 7 to 11 to try Maths and English. Parents and carers apply, not children.</p>
+      <p class="small muted">We only use these details to contact you about the pilot. We don't ask for your child's name. See our <a href="privacy.html">privacy notice</a>.</p>
+    </div>
+
+    <form id="pilot-form" novalidate>
+      <div class="field">
+        <label for="pf-name">Your name</label>
+        <input id="pf-name" name="name" type="text" autocomplete="name" maxlength="80" required aria-describedby="pf-name-err">
+        <span class="err" id="pf-name-err"></span>
+      </div>
+      <div class="field">
+        <label for="pf-email">Your email</label>
+        <input id="pf-email" name="email" type="email" autocomplete="email" maxlength="120" required aria-describedby="pf-email-err">
+        <span class="err" id="pf-email-err"></span>
+      </div>
+      <div class="row2">
+        <div class="field">
+          <label for="pf-year">Child's year group</label>
+          <select id="pf-year" name="year_group" required>
+            <option value="Year 7">Year 7</option>
+            <option value="Year 8">Year 8</option>
+            <option value="Year 9" selected>Year 9</option>
+            <option value="Year 10">Year 10</option>
+            <option value="Year 11">Year 11</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="pf-subject">Subject to try</label>
+          <select id="pf-subject" name="subject" required>
+            <option value="Maths and English">Maths and English</option>
+            <option value="Maths">Maths</option>
+            <option value="English">English</option>
+          </select>
+        </div>
+      </div>
+      <div class="hp" aria-hidden="true">
+        <label for="pf-website">Leave this empty</label>
+        <input id="pf-website" name="_honey" type="text" tabindex="-1" autocomplete="off">
+      </div>
+      <label class="check" for="pf-consent">
+        <input id="pf-consent" name="consent" type="checkbox" required aria-describedby="pf-consent-err">
+        <span>I'm the child's parent or carer, and I'm happy to be contacted about the pilot.</span>
+      </label>
+      <span class="err" id="pf-consent-err"></span>
+      <button class="btn btn-primary" type="submit" id="pf-submit">Apply for a place</button>
+      <div id="pf-status" role="status" aria-live="polite"></div>
+    </form>
+  </div>
+</section>
+
+<section class="section band-white" id="faq" aria-labelledby="faq-title">
+  <div class="wrap">
+    <div class="section-head"><h2 id="faq-title">Questions parents ask</h2></div>
+    <div class="faq">
+      <details><summary>Will it just do my child's homework?</summary><p>No. The tutor asks for an attempt first and gives hints one step at a time. It won't write essays or hand over answers to copy, and you can read every conversation.</p></details>
+      <details><summary>Which subjects and exam boards does it cover?</summary><p>We start with Maths and English for Years 7 to 11, following the national curriculum. For GCSE we start with Pearson Edexcel Maths and AQA English, and add more boards and subjects as we grow.</p></details>
+      <details><summary>Is it safe for my child?</summary><p>It's designed to meet the Department for Education's generative AI product safety standards. It filters harmful content, stays on schoolwork, never pretends to be a person, and alerts you if it spots a worry.</p></details>
+      <details><summary>What happens to my child's data?</summary><p>It's stored in the UK, never sold, never used for adverts and never used to train AI. Voice recordings are deleted once they're turned into text. You can ask us to delete everything at any time.</p></details>
+      <details><summary>How much will it cost?</summary><p>The pilot is free. After the pilot, there will be a free plan and paid plans per child, with a discount for brothers and sisters. We'll set prices with our pilot families.</p></details>
+      <details><summary>Does it replace a teacher or tutor?</summary><p>No. It's a study aid that supports what your child learns at school. The tutor is an AI and can make mistakes, so check anything important with a teacher.</p></details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <p><b>nudge learn</b> is a Black Rose Digital product.</p>
+      <p>Questions? Email <a href="mailto:christopher@blackrosedigital.com">christopher@blackrosedigital.com</a></p>
+    </div>
+    <nav aria-label="Legal">
+      <a href="privacy.html">Privacy notice</a>
+      <a href="terms.html">Terms of use</a>
+      <a href="#different">Safety</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

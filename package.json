@@ -1,0 +1,18 @@
+{
+  "name": "nudgelearn",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Nudge Learn website: the AI tutor that nudges, not tells.",
+  "license": "UNLICENSED",
+  "scripts": {
+    "serve": "node tests/server.js",
+    "test": "node tests/run.js"
+  },
+  "devDependencies": {
+    "axe-core": "4.14.1",
+    "playwright": "1.63.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

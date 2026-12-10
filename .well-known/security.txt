@@ -1,0 +1,4 @@
+Contact: mailto:christopher@blackrosedigital.com
+Expires: 2027-12-10T00:00:00.000Z
+Preferred-Languages: en
+Policy: https://github.com/Blackrosedigital/NudgeLearn/blob/main/SECURITY.md

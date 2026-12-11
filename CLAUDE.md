@@ -26,6 +26,19 @@ This repo follows the Black Rose Digital **Product Engineering Agents playbook**
 - **Plain English** in all copy: short sentences, sentence case, UK spelling.
 - **No secrets in the repo.** Keys go in GitHub secrets or the host's secret store.
 
-## Agents
+## Engineering playbook and agents
 
-Role definitions live in `.claude/agents/`. Review agents are read-only; only `testing` and `devops` may write files.
+This repo follows the Black Rose Digital engineering playbook (`Blackrosedigital/engineering-playbook`, private).
+
+- **Where it is:** clone it beside this repo as `../engineering-playbook`. If it is not there, read files with `gh api repos/Blackrosedigital/engineering-playbook/contents/<path> --jq .content | base64 -d`. Never copy playbook files into this repo.
+- **Read before acting:** `README.md`, the `playbook/` file for the area you are working in, and this product's annex, `annexes/nudgelearn.md`.
+- **Precedence:** the playbook sets the floor. This file and the annex may be stricter, never looser.
+- **Agents:** `.claude/agents/` holds the six shared agents (architect, security, code-review, testing, devops, compliance). They are synced from the playbook; do not edit them here.
+- **Three gates, all approved by Christopher:** design (architect, security), merge (code-review, testing, security), release (devops, compliance).
+- **Records:** ADRs in `docs/adr/`, threat models in `docs/security/`, compliance checklists in `docs/compliance/`, runbooks in `docs/runbooks/`.
+
+### Commands
+
+- Install: `npm install` then `npx playwright install chromium`
+- Serve: `npm run serve`
+- Test: `npm test`
